@@ -1,0 +1,39 @@
+# Margaret Conde Paredes
+
+> PhD candidate in Neurobiology and Behavior at Columbia University's Zuckerman
+> Institute, co-advised by Attila Losonczy and Erdem Varol, and a member of the
+> Neuroinformatics Lab at NYU Tandon. She studies how the sleeping hippocampus
+> chooses which memories to keep.
+
+Full name: Margaret-Estefani Conde Paredes. Publications are indexed under
+"Conde Paredes ME".
+
+## Research
+
+Records neurons in mice as they learn and sleep, identifies the molecular type
+of those same cells afterwards, and builds computational models connecting the
+two. Focus on the inhibitory interneurons that shape hippocampal replay, and on
+what neural physiology implies for AI systems that learn without forgetting.
+
+Methods and topics: sleep and memory consolidation, hippocampal interneurons,
+two-photon calcium imaging, spatial transcriptomics (MERFISH, RNAscope),
+machine learning for neural data, NeuroAI.
+
+A separate strand studies ovary regeneration in the axolotl.
+
+## Funding and fellowships
+
+Boehringer Ingelheim Fonds PhD fellowship; fellow at Columbia Technology
+Ventures.
+
+## Links
+
+- Site: https://margaret-conde-paredes.github.io/
+- Google Scholar: https://scholar.google.com/citations?hl=en&user=dRWiliwAAAAJ
+- GitHub: https://github.com/margaret-conde-paredes
+- Substack: https://margaretconde.substack.com
+- LinkedIn: https://www.linkedin.com/in/estefani-margaretconde/
+- X: https://x.com/Margaret_Conde_
+- ResearchHub: https://www.researchhub.com/author/8735420
+- CV (PDF): https://margaret-conde-paredes.github.io/cv.pdf
+- Contact and support: https://margaret-conde-paredes.github.io/#contact
