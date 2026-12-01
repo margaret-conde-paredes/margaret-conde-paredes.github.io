@@ -719,6 +719,12 @@ const ripVal=(t,tr)=>{ const d=t-tr; return -2.1*Math.exp(-sq(d/0.07))+Math.exp(
         const a=act[k]; if(!a) return; const v=Math.min(1,a.v); ctx.globalCompositeOperation=GLOW();
         const g=ctx.createRadialGradient(px,py,0,px,py,r0*3.2); g.addColorStop(0,rgba(a.c,.5*v)); g.addColorStop(1,rgba(a.c,0)); ctx.fillStyle=g; ctx.beginPath(); ctx.arc(px,py,r0*3.2,0,7); ctx.fill();
         ctx.globalCompositeOperation='source-over'; ctx.fillStyle=rgba(mixC(darken(a.c,.12),lighten(a.c,.25),NT),Math.min(1,.25+v)); ctx.beginPath(); ctx.arc(px,py,r0*(.9+.5*v),0,7); ctx.fill(); }); }
+    if(NT>.45){ const zx=ix+iw*.62, zy=iy+L.ih*.40, ph=(t*.5)%1, fade=Math.min(1,(NT-.45)/.25);
+      for(let z=0;z<3;z++){ const q=(ph+z/3)%1, sz=(mob?11:13.5)+z*2.5+q*5.5, al=Math.sin(Math.PI*q)*.95*fade;
+        const px=zx+q*15+z*3, py=zy-q*26;
+        ctx.font=F(600,sz); ctx.lineJoin='round'; ctx.lineWidth=Math.max(1.4,sz*.14);
+        ctx.strokeStyle=rgba([214,96,143],al); ctx.strokeText('z',px,py);
+        ctx.fillStyle=rgba([214,96,143],al); ctx.fillText('z',px,py); } }
     const hx=ix+HIPPO.ex*iw, hy=iy+HIPPO.ey*L.ih;
     ctx.font=F(600,mob?12:11.5); ctx.fillStyle=rgba(RO,.95);
     if(mob){ ctx.fillText('hippocampus',ix+iw+12,iy+L.ih*.5); ctx.font=F(500,11); ctx.fillStyle=rgba(MUT,NT>.5?.6:.9); ctx.fillText('where memories form',ix+iw+12,iy+L.ih*.5+15); }
