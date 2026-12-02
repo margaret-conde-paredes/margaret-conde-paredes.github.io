@@ -713,12 +713,14 @@ const ripVal=(t,tr)=>{ const d=t-tr; return -2.1*Math.exp(-sq(d/0.07))+Math.exp(
       const tc=tintHead(col.map(v=>Math.round(v/8)*8));
       ctx.save(); ctx.globalAlpha=.9;
       if(tc) ctx.drawImage(tc,hx0,hy0,hw,hh); ctx.globalAlpha=1;
-      ctx.setLineDash([2,4]); ctx.lineWidth=1.1; ctx.strokeStyle=rgba(col,.38);
+      ctx.setLineDash([2,4]); ctx.lineWidth=1.1; ctx.strokeStyle=rgba(col,.38-.26*NT);
       for(let i=0;i<2;i++){ const cx=m+i*(cww+L.cardGap)+cww, cy=L.cardY+chh*(.34+i*.3);
         ctx.beginPath(); ctx.moveTo(hx0-6,hy0+hh*.42); ctx.lineTo(cx+5,cy); ctx.stroke(); }
       ctx.setLineDash([]);
       ctx.font=F(600,12.5); ctx.fillStyle=rgba(col,.85);
-      ctx.fillText('seen today', hx0+hw+W*.022, hy0+hh*.52);
+      const lx=hx0+hw+W*.022, ly=hy0+hh*.52;
+      if(NT>.5){ ctx.fillText('seen earlier,', lx, ly-8); ctx.fillStyle=rgba(RO,.85*NT); ctx.fillText('replaying', lx, ly+9); }
+      else ctx.fillText('seen today', lx, ly);
       ctx.restore(); }
     placeButtons(W,H);
     // narration + hint
